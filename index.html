@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#0a0a0a" />
+<title>내 웹앱 모음</title>
+<style>
+  :root { --bg:#0a0a0a; --bg2:#141414; --bg3:#1e1e1e; --fg:#e8e8e8; --fg-mid:#9a9a9a; --accent:#1db954; --accent-bright:#1ed760; --radius:20px; }
+  * { box-sizing:border-box; margin:0; padding:0; -webkit-tap-highlight-color:transparent; }
+  html, body { min-height:100%; background:var(--bg); color:var(--fg); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR",sans-serif; }
+  header { display:flex; flex-wrap:wrap; align-items:baseline; gap:8px 18px; padding:22px 24px 14px; border-bottom:1px solid #222; background:var(--bg2); }
+  h1 { font-size:34px; font-weight:800; }
+  h1 b { color:var(--accent); }
+  .sub { font-size:18px; color:var(--fg-mid); }
+  main { padding:22px 24px 40px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap:18px; }
+  a.card { display:flex; align-items:center; gap:22px; min-height:150px; padding:22px 26px; background:var(--bg2); border:2px solid #262626; border-radius:var(--radius); color:var(--fg); text-decoration:none; min-width:0; }
+  a.card:hover, a.card:focus-visible, a.card:active { border-color:var(--accent); background:var(--bg3); outline:none; }
+  .icon { font-size:64px; line-height:1; flex-shrink:0; }
+  .text { flex:1 1 0; min-width:0; }
+  .name { font-size:32px; font-weight:800; line-height:1.2; overflow-wrap:break-word; word-break:normal; }
+  .desc { font-size:20px; color:var(--fg-mid); margin-top:8px; line-height:1.35; overflow-wrap:break-word; word-break:keep-all; }
+  .go { font-size:34px; color:var(--accent-bright); flex-shrink:0; }
+  .msg { font-size:22px; color:var(--fg-mid); padding:40px 0; text-align:center; }
+  footer { padding:0 24px 30px; font-size:15px; color:#555; }
+  @media (max-width: 600px) {
+    header { padding:16px 16px 10px; }
+    h1 { font-size:26px; }
+    .sub { font-size:15px; }
+    main { padding:14px 12px 30px; }
+    .grid { gap:12px; }
+    a.card { min-height:110px; padding:16px; gap:14px; }
+    .icon { font-size:44px; }
+    .name { font-size:24px; }
+    .desc { font-size:16px; }
+    .go { font-size:26px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>🧩 <b>내 웹앱</b> 모음</h1>
+  <div class="sub">카드를 누르면 앱이 열려요</div>
+</header>
+<main>
+  <div class="grid" id="grid"><div class="msg">불러오는 중…</div></div>
+</main>
+<footer>앱 추가는 apps.json 에 한 줄 넣으면 돼요.</footer>
+<script>
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  fetch('apps.json?t=' + Date.now(), { cache:'no-store' })
+    .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then((apps) => {
+      const g = document.getElementById('grid');
+      if (!apps.length) { g.innerHTML = '<div class="msg">등록된 앱이 없어요.</div>'; return; }
+      g.innerHTML = apps.map((a) =>
+        '<a class="card" href="' + esc(a.url) + '"><span class="icon">' + esc(a.icon || '🔗') + '</span>' +
+        '<span class="text"><span class="name" style="display:block">' + esc(a.name) + '</span><span class="desc" style="display:block">' + esc(a.desc) + '</span></span>' +
+        '<span class="go">›</span></a>').join('');
+    })
+    .catch(() => { document.getElementById('grid').innerHTML = '<div class="msg">앱 목록을 불러오지 못했어요. 새로고침해 주세요.</div>'; });
+</script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+[
+  {
+    "icon": "🎵",
+    "name": "가사 디스플레이",
+    "url": "https://badshouter-design.github.io/tesla-lyrics/",
+    "desc": "Spotify 재생 곡 실시간 가사 + 한글 번역",
+    "repo": "https://github.com/badshouter-design/tesla-lyrics",
+    "created": "2026-12 초"
+  },
+  {
+    "icon": "📈",
+    "name": "트렌드 디스플레이",
+    "url": "https://badshouter-design.github.io/tesla-trends/",
+    "desc": "미국 실시간 트렌딩 키워드 (6개 소스)",
+    "repo": "https://github.com/badshouter-design/tesla-trends",
+    "created": "2026-12-12~13"
+  }
+]
