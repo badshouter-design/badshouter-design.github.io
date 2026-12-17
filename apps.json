@@ -14,5 +14,13 @@
     "desc": "미국 실시간 트렌딩 키워드 (6개 소스)",
     "repo": "https://github.com/badshouter-design/tesla-trends",
     "created": "2026-12-12~13"
+  },
+  {
+    "icon": "📊",
+    "name": "지표 대시보드",
+    "url": "https://badshouter-design.github.io/metrics/",
+    "desc": "실적·연준·데이터센터·GPU·한국·주식·토큰·로보택시 8개 카테고리 지표 + 다가오는 발표",
+    "repo": "https://github.com/badshouter-design/badshouter-design.github.io/tree/main/metrics",
+    "created": "2026-12-17"
   }
 ]

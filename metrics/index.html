@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#0a0a0a" />
+<title>지표 대시보드</title>
+<style>
+:root{--bg:#0a0a0a;--bg2:#141414;--bg3:#1e1e1e;--fg:#ececec;--dim:#7a7a7a;--mid:#a8a8a8;--accent:#4da3ff;--up:#ff5c5c;--down:#4d8dff;--warn:#f1c40f;--r:16px;--touch:56px}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR",sans-serif;touch-action:manipulation}
+header{position:sticky;top:0;z-index:5;background:var(--bg2);border-bottom:1px solid #222;padding:10px 14px}
+.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.title{font-size:26px;font-weight:800}.title b{color:var(--accent)}
+.upd{font-size:17px;color:var(--mid)}.spacer{flex:1}
+.btn{height:var(--touch);min-width:var(--touch);padding:0 18px;font-size:20px;font-weight:700;border:2px solid transparent;border-radius:var(--r);background:var(--bg3);color:var(--fg);cursor:pointer;white-space:nowrap;font-family:inherit;display:inline-flex;align-items:center;gap:8px}
+.btn:active{transform:scale(.97)}.btn.on{background:var(--accent);color:#000}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-top:10px;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
+main{padding:14px;max-width:1600px;margin:0 auto}
+h2{font-size:24px;margin:6px 0 10px}
+.up-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:10px;margin-bottom:18px}
+.ev{background:var(--bg2);border-radius:var(--r);padding:14px 16px;border-left:6px solid #333}
+.ev.big{border-left-color:var(--up)}
+.ev .d{font-size:22px;font-weight:800}.ev .t{font-size:21px;font-weight:700;margin:4px 0}
+.ev .l{font-size:17px;color:var(--mid)}
+.badge{display:inline-block;font-size:15px;font-weight:800;padding:3px 10px;border-radius:8px;margin-right:6px;vertical-align:middle}
+.b-big{background:#3a1717;color:#ff8a80}.b-norm{background:#222;color:var(--mid)}
+.g-공식{background:#16301f;color:#6be38f}.g-규제{background:#13284a;color:#8ab8ff}.g-커뮤니티{background:#3a3210;color:#f5d76e}.g-추정{background:#3a2510;color:#ffb36b}.g-미확인{background:#3a1717;color:#ff8a80}
+.next{font-size:19px;color:var(--mid);margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:12px}
+.card{background:var(--bg2);border-radius:var(--r);padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.card .n{font-size:20px;font-weight:700;color:var(--mid)}
+.card .v{font-size:42px;font-weight:800;line-height:1.1;word-break:keep-all}
+.card .v small{font-size:20px;font-weight:600;color:var(--mid);margin-left:6px}
+.card .meta{font-size:17px;color:var(--mid)}
+.chg{font-size:20px;font-weight:800}.chg.up{color:var(--up)}.chg.down{color:var(--down)}.chg.flat{color:var(--mid)}
+.memo{font-size:16px;color:#c8c8c8;line-height:1.4}
+.src{font-size:15px;color:var(--dim);word-break:break-all}.src a{color:#7fb6ff}
+details{margin-top:4px}summary{cursor:pointer;font-size:18px;font-weight:700;color:var(--accent);min-height:44px;display:flex;align-items:center;list-style:none}
+summary::-webkit-details-marker{display:none}
+.hist{display:flex;flex-direction:column;gap:6px;margin-top:4px}
+.hrow{display:flex;gap:10px;flex-wrap:wrap;font-size:17px;padding:6px 0;border-top:1px solid #222}
+.hrow .hd{color:var(--mid);min-width:105px}.hrow .hv{font-weight:700}
+.empty{color:var(--dim);font-size:18px;padding:20px 0}
+.err{background:#2a1414;color:#ff8a80;padding:12px;border-radius:12px;font-size:18px}
+@media (max-width:600px){.card .v{font-size:34px}.title{font-size:22px}.btn{font-size:18px;padding:0 14px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top"><div class="title">📊 <b>지표</b> 대시보드</div><div class="upd" id="upd"></div><div class="spacer"></div><button class="btn" id="reload">↻ 새로고침</button></div>
+  <div class="tabs" id="tabs"></div>
+</header>
+<main>
+  <section id="upcoming"></section>
+  <section id="cat"></section>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const linkify=s=>esc(s).replace(/https?:\/\/[^\s·]+/g,u=>'<a href="'+u+'" target="_blank" rel="noopener">'+u.replace(/^https?:\/\//,"").slice(0,48)+(u.length>56?"…":"")+'</a>');
+const gcls=g=>"g-"+(g==="공식"?"공식":g==="규제"?"규제":g&&g.startsWith("커뮤니티")?"커뮤니티":g==="추정"?"추정":"미확인");
+const dir=c=>{c=String(c||"").trim(); if(!c) return "flat"; if(c[0]==="+"||c.includes("인상")) return "up"; if(c[0]==="-"||c[0]==="−") return "down"; return "flat";};
+const DOW="일월화수목금토";
+let DATA=null, CUR=localStorage.getItem("metrics.cat")||"";
+function kstLabel(e){
+  const k=new Date(new Date(e.kst_sort).getTime()+9*3600e3);
+  return (k.getUTCMonth()+1)+"/"+k.getUTCDate()+" ("+DOW[k.getUTCDay()]+")"+(e.has_time?" "+String(k.getUTCHours()).padStart(2,"0")+":"+String(k.getUTCMinutes()).padStart(2,"0"):"");
+}
+function evHTML(e){
+  return '<div class="ev '+(e.importance==="큰 발표"?"big":"")+'"><div class="d">'+kstLabel(e)+' <span class="l">한국 시각</span></div>'+
+    '<div class="t">'+(e.importance==="큰 발표"?'<span class="badge b-big">큰 발표</span>':'<span class="badge b-norm">일반</span>')+esc(e.title)+'</div>'+
+    '<div class="l">현지: '+esc(e.local)+'</div>'+(e.memo?'<div class="l" style="margin-top:4px">'+linkify(e.memo)+'</div>':'')+'</div>';
+}
+function upcoming(days,cat){
+  const now=Date.now()-6*3600e3, lim=Date.now()+days*86400e3;
+  return DATA.events.filter(e=>e.status!=="발표됨"&&(!cat||e.category===cat)).filter(e=>{const t=new Date(e.kst_sort).getTime();return t>=now&&t<=lim;});
+}
+function renderUpcoming(){
+  const l=upcoming(14);
+  $("#upcoming").innerHTML='<h2>⏰ 다가오는 발표 (14일)</h2>'+(l.length?'<div class="up-list">'+l.map(evHTML).join("")+'</div>':'<div class="empty">14일 안에 예정된 발표가 없어요.</div>');
+}
+function card(m){
+  const x=m.latest;
+  const h=m.history.length?'<details><summary>▸ 히스토리 '+m.history.length+'건</summary><div class="hist">'+m.history.map(r=>'<div class="hrow"><span class="hd">'+esc(r.date)+'</span><span class="hv">'+esc(r.value)+' '+esc(r.unit)+'</span><span class="chg '+dir(r.change)+'" style="font-size:17px">'+esc(r.change)+'</span>'+(r.grade!==x.grade?'<span class="badge '+gcls(r.grade)+'">'+esc(r.grade)+'</span>':'')+'</div>').join("")+'</div></details>':'';
+  return '<div class="card"><div class="n">'+esc(m.name)+'</div>'+
+    '<div class="v">'+esc(x.value)+'<small>'+esc(x.unit)+'</small></div>'+
+    (x.change?'<div class="chg '+dir(x.change)+'">'+esc(x.change)+'</div>':'')+
+    '<div class="meta">'+esc(x.date)+' · <span class="badge '+gcls(x.grade)+'">'+esc(x.grade)+'</span></div>'+
+    (x.memo?'<div class="memo">'+esc(x.memo)+'</div>':'')+
+    '<div class="src">출처: '+linkify(x.source)+'</div>'+h+'</div>';
+}
+function renderCat(){
+  const c=DATA.categories.find(c=>c.name===CUR)||DATA.categories[0]; CUR=c.name;
+  document.querySelectorAll("#tabs .btn").forEach(b=>b.classList.toggle("on",b.dataset.c===CUR));
+  const nx=upcoming(400,c.name)[0];
+  $("#cat").innerHTML='<h2>'+c.icon+' '+esc(c.name)+'</h2>'+
+    '<div class="next">다음 발표: '+(nx?esc(nx.title)+' — '+kstLabel(nx)+' (한국) / '+esc(nx.local):'예정된 발표 없음')+'</div>'+
+    (c.metrics.length?'<div class="grid">'+c.metrics.map(card).join("")+'</div>':'<div class="empty">아직 지표가 없어요.</div>');
+}
+function render(){
+  $("#upd").textContent="갱신 "+DATA.updated+" (KST)";
+  $("#tabs").innerHTML=DATA.categories.map(c=>'<button class="btn" data-c="'+esc(c.name)+'">'+c.icon+' '+esc(c.name)+'</button>').join("");
+  document.querySelectorAll("#tabs .btn").forEach(b=>b.onclick=()=>{CUR=b.dataset.c;localStorage.setItem("metrics.cat",CUR);renderCat();window.scrollTo({top:$("#cat").offsetTop-130,behavior:"smooth"});});
+  renderUpcoming(); renderCat();
+}
+async function load(){
+  try{const r=await fetch("data.json?t="+Date.now(),{cache:"no-store"}); if(!r.ok) throw new Error(r.status); DATA=await r.json(); render();}
+  catch(e){$("#cat").innerHTML='<div class="err">데이터를 불러오지 못했어요 ('+esc(e.message)+')</div>';}
+}
+$("#reload").onclick=load; load();
+<\/script>
+</body></html>

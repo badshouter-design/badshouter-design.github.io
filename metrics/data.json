@@ -1,0 +1,1590 @@
+{
+ "updated": "2026-12-17 21:15",
+ "categories": [
+  {
+   "name": "실적 캘린더",
+   "icon": "📅",
+   "metrics": [
+    {
+     "name": "FOMC 다음 회의",
+     "latest": {
+      "date": "2027-01-27",
+      "value": "2027-01-26~27",
+      "unit": "회의 일정",
+      "change": "",
+      "source": "연준 2027 일정 발표 https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+      "grade": "공식",
+      "memo": "결정 발표 1/27 오후 2시(미 동부) = 한국 1/28 오전 4시",
+      "notion": "https://app.notion.com/p/43952bff703281269066f06842dcfe2d"
+     },
+     "history": []
+    },
+    {
+     "name": "TSMC (TSM) 다음 실적",
+     "latest": {
+      "date": "2027-01-14",
+      "value": "2027-01-14",
+      "unit": "발표 예정일",
+      "change": "",
+      "source": "Theta Research https://www.theta.md/earnings/tsm/q4-2026",
+      "grade": "공식",
+      "memo": "2026 4분기, 미국 장 시작 전. 컨센서스 EPS 5.16달러, 매출 1조 7,078억 대만달러. 11/30 기준(오래됨), 회사 공지 확인 필요. 가이던스 수치는 아직 미수집",
+      "notion": "https://app.notion.com/p/43952bff7032813483b1d210d124c6e1"
+     },
+     "history": []
+    },
+    {
+     "name": "마이크로소프트 (MSFT) 다음 실적",
+     "latest": {
+      "date": "2027-01-27",
+      "value": "2027-01-27",
+      "unit": "발표 예정일",
+      "change": "",
+      "source": "Theta Research https://www.theta.md/earnings/msft/q2-2027",
+      "grade": "공식",
+      "memo": "FY27 2분기, 장 마감 후. 컨센서스 EPS 4.85달러, 매출 966.9억 달러. 12/11 기준. 가이던스 수치는 아직 미수집",
+      "notion": "https://app.notion.com/p/43952bff7032819489a7ef6f217b1c57"
+     },
+     "history": []
+    },
+    {
+     "name": "메타 (META) 다음 실적",
+     "latest": {
+      "date": "2027-01-27",
+      "value": "2027-01-27",
+      "unit": "발표 예정일",
+      "change": "",
+      "source": "Theta Research https://www.theta.md/earnings/meta/q4-2026",
+      "grade": "공식",
+      "memo": "2026 4분기, 장 마감 후. 컨센서스 EPS 8.31달러, 매출 751.8억 달러. 12/11 기준. 가이던스 수치는 아직 미수집",
+      "notion": "https://app.notion.com/p/43952bff7032819f9489e9c7953edf42"
+     },
+     "history": []
+    },
+    {
+     "name": "브로드컴 (AVGO) 다음 실적",
+     "latest": {
+      "date": "2027-03-03",
+      "value": "2027-03-03",
+      "unit": "발표 예정일",
+      "change": "",
+      "source": "Theta Research https://www.theta.md/earnings/avgo/q1-2027",
+      "grade": "공식",
+      "memo": "FY27 1분기, 장 마감 후. 컨센서스 EPS 4.26달러, 매출 388.0억 달러. 12/11 기준. 가이던스 수치는 아직 미수집",
+      "notion": "https://app.notion.com/p/43952bff703281c7b662e86a9ef4b0e2"
+     },
+     "history": []
+    },
+    {
+     "name": "아마존 (AMZN) 다음 실적",
+     "latest": {
+      "date": "2027-02-04",
+      "value": "2027-02-04",
+      "unit": "발표 예정일",
+      "change": "",
+      "source": "Theta Research https://www.theta.md/earnings/amzn/q4-2026",
+      "grade": "공식",
+      "memo": "2026 4분기, 장 마감 후. 컨센서스 EPS 2.39달러, 매출 2,449.8억 달러. 12/11 기준. 가이던스 수치는 아직 미수집",
+      "notion": "https://app.notion.com/p/43952bff703281c5a803e3152fbcc893"
+     },
+     "history": []
+    },
+    {
+     "name": "알파벳 (GOOGL) 다음 실적",
+     "latest": {
+      "date": "2027-02-03",
+      "value": "2027-02-03",
+      "unit": "발표 예정일",
+      "change": "",
+      "source": "MarketBeat https://www.marketbeat.com/stocks/NASDAQ/GOOGL/earnings/",
+      "grade": "추정",
+      "memo": "2026 4분기 (회사 미확정, 과거 일정 기반 추정). 직전 분기(10/28) EPS 2.12달러, 매출 1,275.8억 달러. 추정일. 가이던스 수치는 아직 미수집",
+      "notion": "https://app.notion.com/p/43952bff70328114bcbcdbd547a031bf"
+     },
+     "history": []
+    },
+    {
+     "name": "엔비디아 (NVDA) 다음 실적",
+     "latest": {
+      "date": "2027-02-24",
+      "value": "2027-02-24",
+      "unit": "발표 예정일",
+      "change": "",
+      "source": "Theta Research https://www.theta.md/earnings/nvda/q4-2027",
+      "grade": "공식",
+      "memo": "FY27 4분기, 장 마감 후. 컨센서스 EPS 2.87달러, 매출 1,302.7억 달러. 12/11 기준. 가이던스 수치는 아직 미수집",
+      "notion": "https://app.notion.com/p/43952bff703281ed9f86e862e7fbf4af"
+     },
+     "history": []
+    }
+   ]
+  },
+  {
+   "name": "연준 유동성",
+   "icon": "🏦",
+   "metrics": [
+    {
+     "name": "기준금리 (DFEDTARL~DFEDTARU)",
+     "latest": {
+      "date": "2026-12-10",
+      "value": "4.00~4.25",
+      "unit": "%",
+      "change": "+0.25%p (인상)",
+      "source": "FOMC 성명 2026-12-09 https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm · FRED DFEDTARU https://fred.stlouisfed.org/series/DFEDTARU",
+      "grade": "공식",
+      "memo": "12/8~9 FOMC에서 0.25%p 인상(12-0), 12/10부터 적용. FRED 12/16까지 같은 값",
+      "notion": "https://app.notion.com/p/43952bff703281ba85cbe7823a2c3b4e"
+     },
+     "history": [
+      {
+       "date": "2026-12-09",
+       "value": "3.75~4.00",
+       "unit": "%",
+       "change": "",
+       "source": "FRED DFEDTARU https://fred.stlouisfed.org/series/DFEDTARU · FRED DFEDTARL https://fred.stlouisfed.org/series/DFEDTARL",
+       "grade": "공식",
+       "memo": "12/9 결정 이전 범위",
+       "notion": "https://app.notion.com/p/43952bff703281bca451fdcd87b4a89c"
+      }
+     ]
+    },
+    {
+     "name": "순유동성 (WALCL−TGA−RRP)",
+     "latest": {
+      "date": "2026-12-09",
+      "value": "5.875",
+      "unit": "조 달러",
+      "change": "+1.75% (+1,011억 달러)",
+      "source": "FRED WALCL·WTREGEN·RRPONTSYD로 계산",
+      "grade": "공식",
+      "memo": "수요일 값으로 계산(역레포는 같은 날 일간값)",
+      "notion": "https://app.notion.com/p/43952bff703281a19e73c988e01f25f1"
+     },
+     "history": [
+      {
+       "date": "2026-12-02",
+       "value": "5.774",
+       "unit": "조 달러",
+       "change": "-0.95% (-555억 달러)",
+       "source": "FRED WALCL·WTREGEN·RRPONTSYD로 계산",
+       "grade": "공식",
+       "memo": "수요일 값으로 계산(역레포는 같은 날 일간값)",
+       "notion": "https://app.notion.com/p/43952bff70328102b1dedafb675e824e"
+      },
+      {
+       "date": "2026-11-25",
+       "value": "5.830",
+       "unit": "조 달러",
+       "change": "+0.09% (+52억 달러)",
+       "source": "FRED WALCL·WTREGEN·RRPONTSYD로 계산",
+       "grade": "공식",
+       "memo": "수요일 값으로 계산(역레포는 같은 날 일간값)",
+       "notion": "https://app.notion.com/p/43952bff703281b1bf4ed0339a494538"
+      },
+      {
+       "date": "2026-11-18",
+       "value": "5.825",
+       "unit": "조 달러",
+       "change": "-0.34% (-200억 달러)",
+       "source": "FRED WALCL·WTREGEN·RRPONTSYD로 계산",
+       "grade": "공식",
+       "memo": "수요일 값으로 계산(역레포는 같은 날 일간값)",
+       "notion": "https://app.notion.com/p/43952bff7032817c86cae59af6fe67bf"
+      },
+      {
+       "date": "2026-11-11",
+       "value": "5.844",
+       "unit": "조 달러",
+       "change": "",
+       "source": "FRED WALCL·WTREGEN·RRPONTSYD로 계산",
+       "grade": "공식",
+       "memo": "수요일 값으로 계산(역레포는 같은 날 일간값)",
+       "notion": "https://app.notion.com/p/43952bff703281c7b8eefa309a387835"
+      }
+     ]
+    },
+    {
+     "name": "역레포 ON RRP (RRPONTSYD)",
+     "latest": {
+      "date": "2026-12-16",
+      "value": "98.7",
+      "unit": "억 달러",
+      "change": "+2873.19% (+95.4억 달러)",
+      "source": "FRED RRPONTSYD https://fred.stlouisfed.org/series/RRPONTSYD",
+      "grade": "공식",
+      "memo": "일간. 성수 초기값 약 3.8억 달러(출처 미확인)",
+      "notion": "https://app.notion.com/p/43952bff7032813ba13ef435c6411f7f"
+     },
+     "history": [
+      {
+       "date": "2026-12-15",
+       "value": "3.3",
+       "unit": "억 달러",
+       "change": "+0.91% (+0.0억 달러)",
+       "source": "FRED RRPONTSYD https://fred.stlouisfed.org/series/RRPONTSYD",
+       "grade": "공식",
+       "memo": "일간. 성수 초기값 약 3.8억 달러(출처 미확인)",
+       "notion": "https://app.notion.com/p/43952bff7032817293b7fe5d15cff5a6"
+      },
+      {
+       "date": "2026-12-14",
+       "value": "3.3",
+       "unit": "억 달러",
+       "change": "-12.50% (-0.5억 달러)",
+       "source": "FRED RRPONTSYD https://fred.stlouisfed.org/series/RRPONTSYD",
+       "grade": "공식",
+       "memo": "일간. 성수 초기값 약 3.8억 달러(출처 미확인)",
+       "notion": "https://app.notion.com/p/43952bff703281d1b386ecfc133d0cee"
+      },
+      {
+       "date": "2026-12-11",
+       "value": "3.8",
+       "unit": "억 달러",
+       "change": "-85.78% (-22.7억 달러)",
+       "source": "FRED RRPONTSYD https://fred.stlouisfed.org/series/RRPONTSYD",
+       "grade": "공식",
+       "memo": "일간. 성수 초기값 약 3.8억 달러(출처 미확인)",
+       "notion": "https://app.notion.com/p/43952bff7032816abe77cdafa5866896"
+      },
+      {
+       "date": "2026-12-10",
+       "value": "26.4",
+       "unit": "억 달러",
+       "change": "",
+       "source": "FRED RRPONTSYD https://fred.stlouisfed.org/series/RRPONTSYD",
+       "grade": "공식",
+       "memo": "일간. 성수 초기값 약 3.8억 달러(출처 미확인)",
+       "notion": "https://app.notion.com/p/43952bff70328142bcffe7743db7bcb9"
+      }
+     ]
+    },
+    {
+     "name": "연준 총자산 (WALCL)",
+     "latest": {
+      "date": "2026-12-09",
+      "value": "6.743",
+      "unit": "조 달러",
+      "change": "+0.08% (+53억 달러)",
+      "source": "FRED WALCL https://fred.stlouisfed.org/series/WALCL",
+      "grade": "공식",
+      "memo": "주간(수요일 기준), H.4.1",
+      "notion": "https://app.notion.com/p/43952bff703281478b7df7c6ad0b8017"
+     },
+     "history": [
+      {
+       "date": "2026-12-02",
+       "value": "6.738",
+       "unit": "조 달러",
+       "change": "+0.09% (+57억 달러)",
+       "source": "FRED WALCL https://fred.stlouisfed.org/series/WALCL",
+       "grade": "공식",
+       "memo": "주간(수요일 기준), H.4.1",
+       "notion": "https://app.notion.com/p/43952bff703281f1892fd269d1e958bc"
+      },
+      {
+       "date": "2026-11-25",
+       "value": "6.732",
+       "unit": "조 달러",
+       "change": "-0.14% (-94억 달러)",
+       "source": "FRED WALCL https://fred.stlouisfed.org/series/WALCL",
+       "grade": "공식",
+       "memo": "주간(수요일 기준), H.4.1",
+       "notion": "https://app.notion.com/p/43952bff70328140b7a5dd2d20f9f894"
+      },
+      {
+       "date": "2026-11-18",
+       "value": "6.741",
+       "unit": "조 달러",
+       "change": "-0.26% (-174억 달러)",
+       "source": "FRED WALCL https://fred.stlouisfed.org/series/WALCL",
+       "grade": "공식",
+       "memo": "주간(수요일 기준), H.4.1",
+       "notion": "https://app.notion.com/p/43952bff703281ae8512f682610fab61"
+      },
+      {
+       "date": "2026-11-11",
+       "value": "6.759",
+       "unit": "조 달러",
+       "change": "",
+       "source": "FRED WALCL https://fred.stlouisfed.org/series/WALCL",
+       "grade": "공식",
+       "memo": "주간(수요일 기준), H.4.1",
+       "notion": "https://app.notion.com/p/43952bff7032815095dfc78ec78635c1"
+      }
+     ]
+    },
+    {
+     "name": "재무부 일반계좌 TGA (WTREGEN)",
+     "latest": {
+      "date": "2026-12-09",
+      "value": "8675",
+      "unit": "억 달러",
+      "change": "-9.89% (-952억 달러)",
+      "source": "FRED WTREGEN https://fred.stlouisfed.org/series/WTREGEN",
+      "grade": "공식",
+      "memo": "주간(수요일 기준), H.4.1",
+      "notion": "https://app.notion.com/p/43952bff7032815d9dd0c43375dc82ee"
+     },
+     "history": [
+      {
+       "date": "2026-12-02",
+       "value": "9627",
+       "unit": "억 달러",
+       "change": "+6.72% (+607억 달러)",
+       "source": "FRED WTREGEN https://fred.stlouisfed.org/series/WTREGEN",
+       "grade": "공식",
+       "memo": "주간(수요일 기준), H.4.1",
+       "notion": "https://app.notion.com/p/43952bff7032816db0e7d4243b9d5615"
+      },
+      {
+       "date": "2026-11-25",
+       "value": "9020",
+       "unit": "억 달러",
+       "change": "-1.59% (-146억 달러)",
+       "source": "FRED WTREGEN https://fred.stlouisfed.org/series/WTREGEN",
+       "grade": "공식",
+       "memo": "주간(수요일 기준), H.4.1",
+       "notion": "https://app.notion.com/p/43952bff70328176b492e0e600460a55"
+      },
+      {
+       "date": "2026-11-18",
+       "value": "9166",
+       "unit": "억 달러",
+       "change": "+0.25% (+22억 달러)",
+       "source": "FRED WTREGEN https://fred.stlouisfed.org/series/WTREGEN",
+       "grade": "공식",
+       "memo": "주간(수요일 기준), H.4.1",
+       "notion": "https://app.notion.com/p/43952bff703281248b1eedc649313dd8"
+      },
+      {
+       "date": "2026-11-11",
+       "value": "9144",
+       "unit": "억 달러",
+       "change": "",
+       "source": "FRED WTREGEN https://fred.stlouisfed.org/series/WTREGEN",
+       "grade": "공식",
+       "memo": "주간(수요일 기준), H.4.1",
+       "notion": "https://app.notion.com/p/43952bff703281c2813dc12a5a3afaff"
+      }
+     ]
+    },
+    {
+     "name": "지급준비금 (WRESBAL)",
+     "latest": {
+      "date": "2026-12-09",
+      "value": "2.992",
+      "unit": "조 달러",
+      "change": "+2.99% (+869억 달러)",
+      "source": "FRED WRESBAL https://fred.stlouisfed.org/series/WRESBAL",
+      "grade": "공식",
+      "memo": "주간(수요일 기준), H.4.1",
+      "notion": "https://app.notion.com/p/43952bff7032811dbc80f65d90c8826f"
+     },
+     "history": [
+      {
+       "date": "2026-12-02",
+       "value": "2.905",
+       "unit": "조 달러",
+       "change": "-1.97% (-582억 달러)",
+       "source": "FRED WRESBAL https://fred.stlouisfed.org/series/WRESBAL",
+       "grade": "공식",
+       "memo": "주간(수요일 기준), H.4.1",
+       "notion": "https://app.notion.com/p/43952bff7032815f9a20dd9bb439fc1a"
+      },
+      {
+       "date": "2026-11-25",
+       "value": "2.964",
+       "unit": "조 달러",
+       "change": "-0.54% (-160억 달러)",
+       "source": "FRED WRESBAL https://fred.stlouisfed.org/series/WRESBAL",
+       "grade": "공식",
+       "memo": "주간(수요일 기준), H.4.1",
+       "notion": "https://app.notion.com/p/43952bff703281338d8cc241eccffc84"
+      },
+      {
+       "date": "2026-11-18",
+       "value": "2.980",
+       "unit": "조 달러",
+       "change": "+0.64% (+191억 달러)",
+       "source": "FRED WRESBAL https://fred.stlouisfed.org/series/WRESBAL",
+       "grade": "공식",
+       "memo": "주간(수요일 기준), H.4.1",
+       "notion": "https://app.notion.com/p/43952bff70328175b306d69e231dc719"
+      },
+      {
+       "date": "2026-11-11",
+       "value": "2.961",
+       "unit": "조 달러",
+       "change": "",
+       "source": "FRED WRESBAL https://fred.stlouisfed.org/series/WRESBAL",
+       "grade": "공식",
+       "memo": "주간(수요일 기준), H.4.1",
+       "notion": "https://app.notion.com/p/43952bff703281ae9c10fcdc92668b25"
+      }
+     ]
+    },
+    {
+     "name": "지급준비금 관리 매입 (RMP)",
+     "latest": {
+      "date": "2026-12-11",
+      "value": "약 100",
+      "unit": "억 달러 (12/14~1/14)",
+      "change": "재개",
+      "source": "뉴욕 연준 발표, 로이터 보도 2026-12-11 https://finance.yahoo.com/economy/policy/articles/ny-fed-restart-management-purchases-204903486.html",
+      "grade": "공식",
+      "memo": "단기 국채 매입. 별도로 재투자 매입 124억 달러. 월별 금액은 고정 아님(뉴욕 연준)",
+      "notion": "https://app.notion.com/p/43952bff7032818dac8ee961891605b9"
+     },
+     "history": []
+    }
+   ]
+  },
+  {
+   "name": "데이터센터 전력 대기 목록",
+   "icon": "⚡",
+   "metrics": [
+    {
+     "name": "대형부하 신청 총량",
+     "latest": {
+      "date": "2026-12-17",
+      "value": "1.08",
+      "unit": "TW",
+      "change": "",
+      "source": "출처 미확인 (성수 초기값)",
+      "grade": "출처 미확인",
+      "memo": "공개 원문 미확인",
+      "notion": "https://app.notion.com/p/43952bff7032818f82daed256506fa2f"
+     },
+     "history": []
+    },
+    {
+     "name": "버지니아 북부 공실률",
+     "latest": {
+      "date": "2026-06-30",
+      "value": "0.2",
+      "unit": "%",
+      "change": "",
+      "source": "CBRE North America Data Center Trends H1 2026 (2026-08-27) https://www.cbre.com/insights/books/north-america-data-center-trends-h1-2026",
+      "grade": "공식",
+      "memo": "2026 상반기. 성수 초기값 0.3%는 출처 미확인(CBRE 값과 다름)",
+      "notion": "https://app.notion.com/p/43952bff703281cfb9a3fc55daf6eb69"
+     },
+     "history": []
+    },
+    {
+     "name": "버지니아 북부 도매 임대료",
+     "latest": {
+      "date": "2026-09-30",
+      "value": "195~240",
+      "unit": "달러/kW·월",
+      "change": "",
+      "source": "EMSNow 'Power, Not Space' (2026-09 시장 가격 가이드 인용) https://www.emsnow.com/power-not-space-the-new-price-of-ai-infrastructure/",
+      "grade": "공식",
+      "memo": "Tier III 도매 호가, 250~500kW 기준. 성수 초기값 '단기 임대료 195~240'과 수치 일치, '단기' 여부는 원문에 없음. 날짜는 2026-09 가이드(일자 미상)",
+      "notion": "https://app.notion.com/p/43952bff703281e2b255cd29cfd62b4b"
+     },
+     "history": []
+    },
+    {
+     "name": "북미 주요시장 공실률",
+     "latest": {
+      "date": "2026-06-30",
+      "value": "1.4",
+      "unit": "%",
+      "change": "−0.2%p",
+      "source": "CBRE North America Data Center Trends H1 2026 (2026-08-27) https://www.cbre.com/insights/books/north-america-data-center-trends-h1-2026",
+      "grade": "공식",
+      "memo": "2026 상반기, 역대 최저. 성수 초기값 1.4%와 일치",
+      "notion": "https://app.notion.com/p/43952bff703281b098ebf0a5ba5a3022"
+     },
+     "history": [
+      {
+       "date": "2025-06-30",
+       "value": "1.6",
+       "unit": "%",
+       "change": "",
+       "source": "CBRE North America Data Center Trends H1 2026",
+       "grade": "공식",
+       "memo": "2025 상반기",
+       "notion": "https://app.notion.com/p/43952bff70328102a68bd89d3c72ae89"
+      }
+     ]
+    },
+    {
+     "name": "실제 가동량",
+     "latest": {
+      "date": "2026-12-17",
+      "value": "3.9",
+      "unit": "GW",
+      "change": "",
+      "source": "출처 미확인 (성수 초기값)",
+      "grade": "출처 미확인",
+      "memo": "공개 원문 미확인",
+      "notion": "https://app.notion.com/p/43952bff70328122848ccfd53d6fd32a"
+     },
+     "history": []
+    },
+    {
+     "name": "연기·중단 물량",
+     "latest": {
+      "date": "2026-11-11",
+      "value": "51.7",
+      "unit": "GW",
+      "change": "",
+      "source": "번스타인 보고서, CryptoBriefing 보도 2026-11-11 https://cryptobriefing.com/bernstein-data-center-pipeline-hyperscalers/",
+      "grade": "공식",
+      "memo": "미국 파이프라인 456GW(9월)의 11%, 역대 최대",
+      "notion": "https://app.notion.com/p/43952bff70328175895ddd138d11b044"
+     },
+     "history": []
+    }
+   ]
+  },
+  {
+   "name": "GPU 임대 가격",
+   "icon": "🖥️",
+   "metrics": [
+    {
+     "name": "B200 임대가 (성수 초기값)",
+     "latest": {
+      "date": "2026-12-17",
+      "value": "8.40",
+      "unit": "달러/시간",
+      "change": "",
+      "source": "출처 미확인 (성수 초기값)",
+      "grade": "출처 미확인",
+      "memo": "",
+      "notion": "https://app.notion.com/p/43952bff70328152a056d7d0a33e78d2"
+     },
+     "history": []
+    },
+    {
+     "name": "B200 임대가 지수 (United Compute)",
+     "latest": {
+      "date": "2026-12-17",
+      "value": "9.47",
+      "unit": "달러/GPU·시간",
+      "change": "+3.5% (24시간), +5.3% (7일)",
+      "source": "United Compute https://unitedcompute.ai/gpu-price-index/b200",
+      "grade": "공식",
+      "memo": "12개 클라우드 최저가의 중앙값, 2026-12-17 21:04(KST) 기준",
+      "notion": "https://app.notion.com/p/43952bff703281f7b503f94df63cafb8"
+     },
+     "history": []
+    },
+    {
+     "name": "H100 SXM 임대가 지수 (Ornn OCPI)",
+     "latest": {
+      "date": "2026-12-16",
+      "value": "2.64",
+      "unit": "달러/GPU·시간",
+      "change": "−16.46% (1개월)",
+      "source": "Ornn OCPI-H100 https://data.ornn.com/markets/h100-sxm",
+      "grade": "공식",
+      "memo": "30일 범위 2.64~3.20달러",
+      "notion": "https://app.notion.com/p/43952bff70328112a592c1eb1f986067"
+     },
+     "history": []
+    },
+    {
+     "name": "H100 임대가 (성수 초기값, 중앙)",
+     "latest": {
+      "date": "2026-12-17",
+      "value": "3.65",
+      "unit": "달러/시간",
+      "change": "",
+      "source": "출처 미확인 (성수 초기값)",
+      "grade": "출처 미확인",
+      "memo": "",
+      "notion": "https://app.notion.com/p/43952bff70328147ba87f1ded13f6d91"
+     },
+     "history": []
+    },
+    {
+     "name": "현물 vs 장기 계약 가격차",
+     "latest": {
+      "date": "2026-12-17",
+      "value": "약 2",
+      "unit": "배 (현물/장기)",
+      "change": "",
+      "source": "출처 미확인 (성수 초기값)",
+      "grade": "출처 미확인",
+      "memo": "",
+      "notion": "https://app.notion.com/p/43952bff70328195b5f6cfb91b38a349"
+     },
+     "history": []
+    }
+   ]
+  },
+  {
+   "name": "한국 관련",
+   "icon": "🇰🇷",
+   "metrics": [
+    {
+     "name": "수도권 전력계통영향평가 신청",
+     "latest": {
+      "date": "2026-03-31",
+      "value": "33.6",
+      "unit": "GW (522건)",
+      "change": "",
+      "source": "CBRE 코리아 보고서, 한국에너지신문 2026-07-14 https://www.kharn.kr/news/article.html?no=31267 · 전자신문 https://www.etnews.com/20260713000288",
+      "grade": "공식",
+      "memo": "2026년 3월 누적 1차 기술검토 신청 33,592MW. 279건(18,050MW) 공급불가",
+      "notion": "https://app.notion.com/p/43952bff7032813c8a85d14b11ec63ea"
+     },
+     "history": []
+    },
+    {
+     "name": "수도권 전력계통영향평가 최종 승인율",
+     "latest": {
+      "date": "2026-03-31",
+      "value": "1.9",
+      "unit": "% (건수 기준)",
+      "change": "",
+      "source": "CBRE 코리아 보고서, 한국에너지신문 2026-07-14 https://www.kharn.kr/news/article.html?no=31267",
+      "grade": "공식",
+      "memo": "최종 승인 10건·1,010MW. 용량 기준 3%",
+      "notion": "https://app.notion.com/p/43952bff70328176b22bf0f217062c89"
+     },
+     "history": []
+    },
+    {
+     "name": "전력기기 3사 수주잔고 합계",
+     "latest": {
+      "date": "2026-09-30",
+      "value": "약 38",
+      "unit": "조원",
+      "change": "",
+      "source": "시사경제 2026-11-05 https://www.sateconomy.co.kr/news/view/1065577086302724",
+      "grade": "공식",
+      "memo": "3분기 말. 효성중공업(중공업 부문) 18조 8,988억원(+71% 전년비), LS일렉트릭 7조 430억원(+73%), HD현대일렉트릭 88.43억 달러(약 12.2조원, +26.6%)",
+      "notion": "https://app.notion.com/p/43952bff70328189ae08c404d2f4ba6a"
+     },
+     "history": []
+    }
+   ]
+  },
+  {
+   "name": "주식 등락",
+   "icon": "📈",
+   "metrics": [
+    {
+     "name": "HD현대일렉트릭 (267260.KS)",
+     "latest": {
+      "date": "2026-12-17",
+      "value": "551,000",
+      "unit": "원",
+      "change": "+4.16%",
+      "source": "Yahoo Finance https://finance.yahoo.com/quote/267260.KS",
+      "grade": "공식",
+      "memo": "종가, 전일 종가 대비",
+      "notion": "https://app.notion.com/p/43952bff7032815280cdc74244fa71d2"
+     },
+     "history": [
+      {
+       "date": "2026-12-16",
+       "value": "529,000",
+       "unit": "원",
+       "change": "+4.34%",
+       "source": "Yahoo Finance https://finance.yahoo.com/quote/267260.KS",
+       "grade": "공식",
+       "memo": "종가, 전일 종가 대비",
+       "notion": "https://app.notion.com/p/43952bff70328122bbe0cca5de6db4e5"
+      },
+      {
+       "date": "2026-12-15",
+       "value": "507,000",
+       "unit": "원",
+       "change": "-0.78%",
+       "source": "Yahoo Finance https://finance.yahoo.com/quote/267260.KS",
+       "grade": "공식",
+       "memo": "종가, 전일 종가 대비",
+       "notion": "https://app.notion.com/p/43952bff703281559488c975e2a73075"
+      }
+     ]
+    },
+    {
+     "name": "LS일렉트릭 (010120.KS)",
+     "latest": {
+      "date": "2026-12-17",
+      "value": "151,300",
+      "unit": "원",
+      "change": "+2.79%",
+      "source": "Yahoo Finance https://finance.yahoo.com/quote/010120.KS",
+      "grade": "공식",
+      "memo": "종가, 전일 종가 대비",
+      "notion": "https://app.notion.com/p/43952bff703281f885aee2407c564acb"
+     },
+     "history": [
+      {
+       "date": "2026-12-16",
+       "value": "147,200",
+       "unit": "원",
+       "change": "+1.10%",
+       "source": "Yahoo Finance https://finance.yahoo.com/quote/010120.KS",
+       "grade": "공식",
+       "memo": "종가, 전일 종가 대비",
+       "notion": "https://app.notion.com/p/43952bff703281d782a3d318b58b87a4"
+      },
+      {
+       "date": "2026-12-15",
+       "value": "145,600",
+       "unit": "원",
+       "change": "+1.18%",
+       "source": "Yahoo Finance https://finance.yahoo.com/quote/010120.KS",
+       "grade": "공식",
+       "memo": "종가, 전일 종가 대비",
+       "notion": "https://app.notion.com/p/43952bff7032818aa4f2de04822790f7"
+      }
+     ]
+    },
+    {
+     "name": "TSMC (TSM)",
+     "latest": {
+      "date": "2026-12-16",
+      "value": "333.40",
+      "unit": "달러",
+      "change": "+5.04%",
+      "source": "Yahoo Finance https://finance.yahoo.com/quote/TSM",
+      "grade": "공식",
+      "memo": "종가, 전일 종가 대비",
+      "notion": "https://app.notion.com/p/43952bff703281b98359e9c5943ec001"
+     },
+     "history": [
+      {
+       "date": "2026-12-15",
+       "value": "317.41",
+       "unit": "달러",
+       "change": "-1.79%",
+       "source": "Yahoo Finance https://finance.yahoo.com/quote/TSM",
+       "grade": "공식",
+       "memo": "종가, 전일 종가 대비",
+       "notion": "https://app.notion.com/p/43952bff703281c78e41ff0a4d01a654"
+      },
+      {
+       "date": "2026-12-14",
+       "value": "323.20",
+       "unit": "달러",
+       "change": "-2.35%",
+       "source": "Yahoo Finance https://finance.yahoo.com/quote/TSM",
+       "grade": "공식",
+       "memo": "종가, 전일 종가 대비",
+       "notion": "https://app.notion.com/p/43952bff70328129a6a8f6fd0d2c5807"
+      }
+     ]
+    },
+    {
+     "name": "마이크로소프트 (MSFT)",
+     "latest": {
+      "date": "2026-12-16",
+      "value": "422.29",
+      "unit": "달러",
+      "change": "+0.00%",
+      "source": "Yahoo Finance https://finance.yahoo.com/quote/MSFT",
+      "grade": "공식",
+      "memo": "종가, 전일 종가 대비",
+      "notion": "https://app.notion.com/p/43952bff703281948064f3cf0f3aae30"
+     },
+     "history": [
+      {
+       "date": "2026-12-15",
+       "value": "422.28",
+       "unit": "달러",
+       "change": "-1.38%",
+       "source": "Yahoo Finance https://finance.yahoo.com/quote/MSFT",
+       "grade": "공식",
+       "memo": "종가, 전일 종가 대비",
+       "notion": "https://app.notion.com/p/43952bff7032818a902ac011431cac93"
+      },
+      {
+       "date": "2026-12-14",
+       "value": "428.19",
+       "unit": "달러",
+       "change": "-2.66%",
+       "source": "Yahoo Finance https://finance.yahoo.com/quote/MSFT",
+       "grade": "공식",
+       "memo": "종가, 전일 종가 대비",
+       "notion": "https://app.notion.com/p/43952bff703281689f72cc501562343d"
+      }
+     ]
+    },
+    {
+     "name": "메타 (META)",
+     "latest": {
+      "date": "2026-12-16",
+      "value": "677.91",
+      "unit": "달러",
+      "change": "+3.07%",
+      "source": "Yahoo Finance https://finance.yahoo.com/quote/META",
+      "grade": "공식",
+      "memo": "종가, 전일 종가 대비",
+      "notion": "https://app.notion.com/p/43952bff703281fb81fac1355ef59e6d"
+     },
+     "history": [
+      {
+       "date": "2026-12-15",
+       "value": "657.72",
+       "unit": "달러",
+       "change": "-0.22%",
+       "source": "Yahoo Finance https://finance.yahoo.com/quote/META",
+       "grade": "공식",
+       "memo": "종가, 전일 종가 대비",
+       "notion": "https://app.notion.com/p/43952bff7032817c83defeefac7cdb36"
+      },
+      {
+       "date": "2026-12-14",
+       "value": "659.14",
+       "unit": "달러",
+       "change": "-4.10%",
+       "source": "Yahoo Finance https://finance.yahoo.com/quote/META",
+       "grade": "공식",
+       "memo": "종가, 전일 종가 대비",
+       "notion": "https://app.notion.com/p/43952bff7032815491c0f026396ebaca"
+      }
+     ]
+    },
+    {
+     "name": "브로드컴 (AVGO)",
+     "latest": {
+      "date": "2026-12-16",
+      "value": "360.68",
+      "unit": "달러",
+      "change": "+3.07%",
+      "source": "Yahoo Finance https://finance.yahoo.com/quote/AVGO",
+      "grade": "공식",
+      "memo": "종가, 전일 종가 대비",
+      "notion": "https://app.notion.com/p/43952bff703281d09200fae2dfe203eb"
+     },
+     "history": [
+      {
+       "date": "2026-12-15",
+       "value": "349.95",
+       "unit": "달러",
+       "change": "+0.53%",
+       "source": "Yahoo Finance https://finance.yahoo.com/quote/AVGO",
+       "grade": "공식",
+       "memo": "종가, 전일 종가 대비",
+       "notion": "https://app.notion.com/p/43952bff70328162ad86c66e682d325b"
+      },
+      {
+       "date": "2026-12-14",
+       "value": "348.12",
+       "unit": "달러",
+       "change": "-0.76%",
+       "source": "Yahoo Finance https://finance.yahoo.com/quote/AVGO",
+       "grade": "공식",
+       "memo": "종가, 전일 종가 대비",
+       "notion": "https://app.notion.com/p/43952bff703281c49d98d4f53a389576"
+      }
+     ]
+    },
+    {
+     "name": "아마존 (AMZN)",
+     "latest": {
+      "date": "2026-12-16",
+      "value": "250.29",
+      "unit": "달러",
+      "change": "-0.23%",
+      "source": "Yahoo Finance https://finance.yahoo.com/quote/AMZN",
+      "grade": "공식",
+      "memo": "종가, 전일 종가 대비",
+      "notion": "https://app.notion.com/p/43952bff70328118bbfbcd590e8f2a47"
+     },
+     "history": [
+      {
+       "date": "2026-12-15",
+       "value": "250.87",
+       "unit": "달러",
+       "change": "-0.95%",
+       "source": "Yahoo Finance https://finance.yahoo.com/quote/AMZN",
+       "grade": "공식",
+       "memo": "종가, 전일 종가 대비",
+       "notion": "https://app.notion.com/p/43952bff703281ad8f18c13fe88e2287"
+      },
+      {
+       "date": "2026-12-14",
+       "value": "253.28",
+       "unit": "달러",
+       "change": "+0.35%",
+       "source": "Yahoo Finance https://finance.yahoo.com/quote/AMZN",
+       "grade": "공식",
+       "memo": "종가, 전일 종가 대비",
+       "notion": "https://app.notion.com/p/43952bff7032815b9208f034e42ce178"
+      }
+     ]
+    },
+    {
+     "name": "알파벳 (GOOGL)",
+     "latest": {
+      "date": "2026-12-16",
+      "value": "266.00",
+      "unit": "달러",
+      "change": "+1.31%",
+      "source": "Yahoo Finance https://finance.yahoo.com/quote/GOOGL",
+      "grade": "공식",
+      "memo": "종가, 전일 종가 대비",
+      "notion": "https://app.notion.com/p/43952bff7032816195faf77ac147d396"
+     },
+     "history": [
+      {
+       "date": "2026-12-15",
+       "value": "262.57",
+       "unit": "달러",
+       "change": "-1.51%",
+       "source": "Yahoo Finance https://finance.yahoo.com/quote/GOOGL",
+       "grade": "공식",
+       "memo": "종가, 전일 종가 대비",
+       "notion": "https://app.notion.com/p/43952bff70328146a3b8f8d7eca6d6e3"
+      },
+      {
+       "date": "2026-12-14",
+       "value": "266.59",
+       "unit": "달러",
+       "change": "-0.84%",
+       "source": "Yahoo Finance https://finance.yahoo.com/quote/GOOGL",
+       "grade": "공식",
+       "memo": "종가, 전일 종가 대비",
+       "notion": "https://app.notion.com/p/43952bff703281b2a52cf3c88dc494a8"
+      }
+     ]
+    },
+    {
+     "name": "엔비디아 (NVDA)",
+     "latest": {
+      "date": "2026-12-16",
+      "value": "123.28",
+      "unit": "달러",
+      "change": "+3.41%",
+      "source": "Yahoo Finance https://finance.yahoo.com/quote/NVDA",
+      "grade": "공식",
+      "memo": "종가, 전일 종가 대비",
+      "notion": "https://app.notion.com/p/43952bff703281e6a4f0e7a8fb615f47"
+     },
+     "history": [
+      {
+       "date": "2026-12-15",
+       "value": "119.22",
+       "unit": "달러",
+       "change": "-3.56%",
+       "source": "Yahoo Finance https://finance.yahoo.com/quote/NVDA",
+       "grade": "공식",
+       "memo": "종가, 전일 종가 대비",
+       "notion": "https://app.notion.com/p/43952bff703281bc8748f32e78be794e"
+      },
+      {
+       "date": "2026-12-14",
+       "value": "123.62",
+       "unit": "달러",
+       "change": "-3.07%",
+       "source": "Yahoo Finance https://finance.yahoo.com/quote/NVDA",
+       "grade": "공식",
+       "memo": "종가, 전일 종가 대비",
+       "notion": "https://app.notion.com/p/43952bff703281e88ba9e0f3b0d6e34c"
+      }
+     ]
+    },
+    {
+     "name": "테슬라 (TSLA)",
+     "latest": {
+      "date": "2026-12-16",
+      "value": "363.56",
+      "unit": "달러",
+      "change": "-0.72%",
+      "source": "Yahoo Finance https://finance.yahoo.com/quote/TSLA",
+      "grade": "공식",
+      "memo": "종가, 전일 종가 대비",
+      "notion": "https://app.notion.com/p/43952bff703281f8a5b8c20815d081a2"
+     },
+     "history": [
+      {
+       "date": "2026-12-15",
+       "value": "366.18",
+       "unit": "달러",
+       "change": "+1.00%",
+       "source": "Yahoo Finance https://finance.yahoo.com/quote/TSLA",
+       "grade": "공식",
+       "memo": "종가, 전일 종가 대비",
+       "notion": "https://app.notion.com/p/43952bff703281cc9d1bd71078594087"
+      },
+      {
+       "date": "2026-12-14",
+       "value": "362.57",
+       "unit": "달러",
+       "change": "+3.84%",
+       "source": "Yahoo Finance https://finance.yahoo.com/quote/TSLA",
+       "grade": "공식",
+       "memo": "종가, 전일 종가 대비",
+       "notion": "https://app.notion.com/p/43952bff7032819ab03ce3be0e0b7f6f"
+      }
+     ]
+    },
+    {
+     "name": "효성중공업 (298040.KS)",
+     "latest": {
+      "date": "2026-12-17",
+      "value": "2,189,000",
+      "unit": "원",
+      "change": "+2.91%",
+      "source": "Yahoo Finance https://finance.yahoo.com/quote/298040.KS",
+      "grade": "공식",
+      "memo": "종가, 전일 종가 대비",
+      "notion": "https://app.notion.com/p/43952bff703281ed8f6bcde70999c046"
+     },
+     "history": [
+      {
+       "date": "2026-12-16",
+       "value": "2,127,000",
+       "unit": "원",
+       "change": "+2.36%",
+       "source": "Yahoo Finance https://finance.yahoo.com/quote/298040.KS",
+       "grade": "공식",
+       "memo": "종가, 전일 종가 대비",
+       "notion": "https://app.notion.com/p/43952bff7032815d9553d4a15db5e1fb"
+      },
+      {
+       "date": "2026-12-15",
+       "value": "2,078,000",
+       "unit": "원",
+       "change": "+1.17%",
+       "source": "Yahoo Finance https://finance.yahoo.com/quote/298040.KS",
+       "grade": "공식",
+       "memo": "종가, 전일 종가 대비",
+       "notion": "https://app.notion.com/p/43952bff703281d7b5e9e726a1269d17"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "토큰 사용량",
+   "icon": "🔤",
+   "metrics": [
+    {
+     "name": "Anthropic (Claude) 요청 점유율 (OpenRouter 기준)",
+     "latest": {
+      "date": "2026-12-07",
+      "value": "6.9",
+      "unit": "%",
+      "change": "요청 수 +9% (전주 대비)",
+      "source": "OpenRouter 순위 https://openrouter.ai/rankings",
+      "grade": "공식",
+      "memo": "OpenRouter 기준, 12/7 시작 주간 텍스트 요청 점유율. 변동률은 점유율이 아니라 요청 수 변화",
+      "notion": "https://app.notion.com/p/43952bff70328174bf76eed0907f9a18"
+     },
+     "history": []
+    },
+    {
+     "name": "DeepSeek 요청 점유율 (OpenRouter 기준)",
+     "latest": {
+      "date": "2026-12-07",
+      "value": "31.6",
+      "unit": "%",
+      "change": "요청 수 +6% (전주 대비)",
+      "source": "OpenRouter 순위 https://openrouter.ai/rankings",
+      "grade": "공식",
+      "memo": "OpenRouter 기준, 12/7 시작 주간 텍스트 요청 점유율. 변동률은 점유율이 아니라 요청 수 변화",
+      "notion": "https://app.notion.com/p/43952bff70328182aa36ddfb2f49016e"
+     },
+     "history": []
+    },
+    {
+     "name": "Google (Gemini) 요청 점유율 (OpenRouter 기준)",
+     "latest": {
+      "date": "2026-12-07",
+      "value": "12.3",
+      "unit": "%",
+      "change": "요청 수 −29% (전주 대비)",
+      "source": "OpenRouter 순위 https://openrouter.ai/rankings",
+      "grade": "공식",
+      "memo": "OpenRouter 기준, 12/7 시작 주간 텍스트 요청 점유율. 변동률은 점유율이 아니라 요청 수 변화",
+      "notion": "https://app.notion.com/p/43952bff70328169bea5c3ad9ee81f1a"
+     },
+     "history": []
+    },
+    {
+     "name": "OpenAI (GPT) 요청 점유율 (OpenRouter 기준)",
+     "latest": {
+      "date": "2026-12-07",
+      "value": "20.3",
+      "unit": "%",
+      "change": "요청 수 −3% (전주 대비)",
+      "source": "OpenRouter 순위 https://openrouter.ai/rankings",
+      "grade": "공식",
+      "memo": "OpenRouter 기준, 12/7 시작 주간 텍스트 요청 점유율. 변동률은 점유율이 아니라 요청 수 변화",
+      "notion": "https://app.notion.com/p/43952bff703281a9881ae55038f292f9"
+     },
+     "history": []
+    },
+    {
+     "name": "OpenRouter 주간 1위 모델 토큰",
+     "latest": {
+      "date": "2026-12-16",
+      "value": "79.5",
+      "unit": "조 토큰/주",
+      "change": "+11%",
+      "source": "OpenRouter 순위 https://openrouter.ai/rankings",
+      "grade": "공식",
+      "memo": "OpenRouter 기준. DeepSeek V4.1 Flash 1017. 6위 Claude Opus 5.5 10.3조, 7위 GPT-6 Luna 8.76조",
+      "notion": "https://app.notion.com/p/43952bff70328121b732f15eb33dc73e"
+     },
+     "history": []
+    },
+    {
+     "name": "xAI (Grok) 요청 점유율 (OpenRouter 기준)",
+     "latest": {
+      "date": "2026-12-07",
+      "value": "상위 9위 밖",
+      "unit": "",
+      "change": "",
+      "source": "OpenRouter 순위 https://openrouter.ai/rankings",
+      "grade": "공식",
+      "memo": "OpenRouter 기준, 기타 작성자 합계 7.1%에 포함",
+      "notion": "https://app.notion.com/p/43952bff7032811fbd2dd504872c32d4"
+     },
+     "history": []
+    },
+    {
+     "name": "구글 월간 토큰 처리량",
+     "latest": {
+      "date": "2026-05-19",
+      "value": "3,200 이상",
+      "unit": "조 토큰/월",
+      "change": "약 7배 (1년)",
+      "source": "구글 I/O 2026 기조연설 https://blog.google/innovation-and-ai/sundar-pichai-io-2026/",
+      "grade": "공식",
+      "memo": "3.2 quadrillion 이상. 날짜는 I/O 2026 무렵(블로그에 정확한 날 미기재)",
+      "notion": "https://app.notion.com/p/43952bff703281a5ae6af2378f50daba"
+     },
+     "history": [
+      {
+       "date": "2025-05-20",
+       "value": "약 480",
+       "unit": "조 토큰/월",
+       "change": "",
+       "source": "구글 I/O 2026 기조연설 https://blog.google/innovation-and-ai/sundar-pichai-io-2026/",
+       "grade": "공식",
+       "memo": "'작년 I/O' 시점 값. 날짜는 I/O 2025 무렵(정확한 날 미기재)",
+       "notion": "https://app.notion.com/p/43952bff703281818b86f9bcb751a7d9"
+      }
+     ]
+    },
+    {
+     "name": "전 세계 토큰 사용량 총량",
+     "latest": {
+      "date": "2026-12-17",
+      "value": "공식 집계 없음",
+      "unit": "",
+      "change": "",
+      "source": "출처 미확인",
+      "grade": "출처 미확인",
+      "memo": "공식 총량 집계처 없음. OpenRouter·각사 발표로 대신 추적",
+      "notion": "https://app.notion.com/p/43952bff703281f381bff1cb321213c1"
+     },
+     "history": []
+    }
+   ]
+  },
+  {
+   "name": "로보택시 트래커",
+   "icon": "🚕",
+   "metrics": [
+    {
+     "name": "미국 로보택시 전체 커버리지",
+     "latest": {
+      "date": "2026-12-17",
+      "value": "3,352",
+      "unit": "mi²",
+      "change": "+505 mi² (30일)",
+      "source": "Robotaxi Tracker https://robotaxitracker.com/",
+      "grade": "커뮤니티(비공식)",
+      "memo": "15개 시장, 최신 덴버·샌디에이고",
+      "notion": "https://app.notion.com/p/43952bff7032815d81e0f2fe79dc273b"
+     },
+     "history": []
+    },
+    {
+     "name": "미국 로보택시 추적 차량 (최소)",
+     "latest": {
+      "date": "2026-12-17",
+      "value": "4,763+",
+      "unit": "대",
+      "change": "+535 (30일)",
+      "source": "Robotaxi Tracker https://robotaxitracker.com/",
+      "grade": "커뮤니티(비공식)",
+      "memo": "테슬라·웨이모·주크 합계 최소값",
+      "notion": "https://app.notion.com/p/43952bff7032811fa2deefe168f2579b"
+     },
+     "history": []
+    },
+    {
+     "name": "웨이모 라스베이거스 서비스",
+     "latest": {
+      "date": "2026-09-14",
+      "value": "운행 시작",
+      "unit": "",
+      "change": "",
+      "source": "웨이모 블로그 https://waymo.com/blog/2026/09/ride-in-las-vegas/",
+      "grade": "공식",
+      "memo": "차량 수 미공개",
+      "notion": "https://app.notion.com/p/43952bff70328199b5bde921d074c64f"
+     },
+     "history": []
+    },
+    {
+     "name": "웨이모 로스앤젤레스 차량",
+     "latest": {
+      "date": "2026-09-01",
+      "value": "900+",
+      "unit": "대",
+      "change": "",
+      "source": "Robotaxi Tracker https://robotaxitracker.com/",
+      "grade": "공식",
+      "memo": "웨이모 발표치(트래커 인용). 트래커 목격 393대. 11/11부터 캘리포니아 고속도로 운행 금지",
+      "notion": "https://app.notion.com/p/43952bff7032814ba3e8c5f91bb0c789"
+     },
+     "history": []
+    },
+    {
+     "name": "웨이모 미국 서비스 면적",
+     "latest": {
+      "date": "2026-12-08",
+      "value": "2,140.5",
+      "unit": "mi²",
+      "change": "+241 mi² (12/8 확장)",
+      "source": "Robotaxi Tracker https://robotaxitracker.com/",
+      "grade": "커뮤니티(비공식)",
+      "memo": "마이애미·올랜도·탬파·댈러스·휴스턴 확장",
+      "notion": "https://app.notion.com/p/43952bff703281f48864f0d3e8842e32"
+     },
+     "history": []
+    },
+    {
+     "name": "웨이모 미국 차량 수 (공식 발표)",
+     "latest": {
+      "date": "2026-09-01",
+      "value": "4,000+",
+      "unit": "대",
+      "change": "",
+      "source": "Robotaxi Tracker https://robotaxitracker.com/",
+      "grade": "공식",
+      "memo": "웨이모 발표치(트래커 인용)",
+      "notion": "https://app.notion.com/p/43952bff7032815b9ee4dfcf4e77bbb7"
+     },
+     "history": []
+    },
+    {
+     "name": "웨이모 미국 차량 수 (추정)",
+     "latest": {
+      "date": "2026-12-17",
+      "value": "4,854",
+      "unit": "대",
+      "change": "+620 (9/18 대비)",
+      "source": "Robotaxi Tracker https://robotaxitracker.com/",
+      "grade": "추정",
+      "memo": "텍사스 허가 1,608대 + 다른 주 발표치 합산 추정",
+      "notion": "https://app.notion.com/p/43952bff7032818abf52cb60f6c91ef3"
+     },
+     "history": []
+    },
+    {
+     "name": "웨이모 샌프란시스코 베이 지역 차량",
+     "latest": {
+      "date": "2026-09-01",
+      "value": "1,200+",
+      "unit": "대",
+      "change": "",
+      "source": "Robotaxi Tracker https://robotaxitracker.com/",
+      "grade": "공식",
+      "memo": "웨이모 발표치(트래커 인용). 트래커 목격 1,664대",
+      "notion": "https://app.notion.com/p/43952bff703281c1b4e7d1813f2e27b5"
+     },
+     "history": []
+    },
+    {
+     "name": "웨이모 오스틴 서비스 면적",
+     "latest": {
+      "date": "2026-12-02",
+      "value": "151.3",
+      "unit": "mi²",
+      "change": "",
+      "source": "Robotaxi Tracker https://robotaxitracker.com/news/tesla-robotaxi-expands-austin-round-rock-cedar-park",
+      "grade": "커뮤니티(비공식)",
+      "memo": "",
+      "notion": "https://app.notion.com/p/43952bff7032819a863de36793e92f4a"
+     },
+     "history": []
+    },
+    {
+     "name": "웨이모 피닉스 차량",
+     "latest": {
+      "date": "2026-09-01",
+      "value": "500+",
+      "unit": "대",
+      "change": "",
+      "source": "Robotaxi Tracker https://robotaxitracker.com/",
+      "grade": "공식",
+      "memo": "웨이모 발표치(트래커 인용). 트래커 목격 415대",
+      "notion": "https://app.notion.com/p/43952bff7032818cb3d5d48f398ef611"
+     },
+     "history": []
+    },
+    {
+     "name": "테슬라 댈러스–포트워스 차량 수 (VIN 조회)",
+     "latest": {
+      "date": "2026-12-14",
+      "value": "683",
+      "unit": "대",
+      "change": "",
+      "source": "Robotaxi Tracker https://robotaxitracker.com/",
+      "grade": "커뮤니티(비공식)",
+      "memo": "트래커 직접 목격 285대. 11/19 댈러스 사이버캡 운행 시작",
+      "notion": "https://app.notion.com/p/43952bff7032812f9112c14b4bf92a55"
+     },
+     "history": []
+    },
+    {
+     "name": "테슬라 마이애미 서비스 면적",
+     "latest": {
+      "date": "2026-12-07",
+      "value": "124.6",
+      "unit": "mi²",
+      "change": "+110% (59.2→124.6)",
+      "source": "Robotaxi Tracker https://robotaxitracker.com/",
+      "grade": "커뮤니티(비공식)",
+      "memo": "마이애미비치·사우스마이애미·도럴 추가",
+      "notion": "https://app.notion.com/p/43952bff703281b3be25fdb4cdbb2f13"
+     },
+     "history": []
+    },
+    {
+     "name": "테슬라 마이애미 차량 수 (VIN 조회)",
+     "latest": {
+      "date": "2026-12-11",
+      "value": "410+",
+      "unit": "대",
+      "change": "",
+      "source": "Robotaxi Tracker https://robotaxitracker.com/",
+      "grade": "커뮤니티(비공식)",
+      "memo": "부분 조회, 최소값",
+      "notion": "https://app.notion.com/p/43952bff703281bd9232da17c1cbb489"
+     },
+     "history": []
+    },
+    {
+     "name": "테슬라 오스틴 서비스 면적",
+     "latest": {
+      "date": "2026-12-02",
+      "value": "690.1",
+      "unit": "mi²",
+      "change": "+56% (442.5→690.1, 12/2 확장)",
+      "source": "Robotaxi Tracker https://robotaxitracker.com/news/tesla-robotaxi-expands-austin-round-rock-cedar-park",
+      "grade": "커뮤니티(비공식)",
+      "memo": "테슬라 앱 경계를 트래커가 측정. 전일 대비는 다음 체크부터",
+      "notion": "https://app.notion.com/p/43952bff70328108b82cd2ab94c57ceb"
+     },
+     "history": []
+    },
+    {
+     "name": "테슬라 오스틴 차량 수 (VIN 조회)",
+     "latest": {
+      "date": "2026-12-14",
+      "value": "1,100",
+      "unit": "대",
+      "change": "",
+      "source": "Robotaxi Tracker https://robotaxitracker.com/",
+      "grade": "커뮤니티(비공식)",
+      "memo": "트래커 직접 목격 784대",
+      "notion": "https://app.notion.com/p/43952bff70328115b64bff57beca3f13"
+     },
+     "history": []
+    },
+    {
+     "name": "테슬라 텍사스 운행 허가 대수",
+     "latest": {
+      "date": "2026-12-17",
+      "value": "2,295",
+      "unit": "대",
+      "change": "",
+      "source": "Robotaxi Tracker https://robotaxitracker.com/",
+      "grade": "규제",
+      "memo": "텍사스 당국 허가 명단을 트래커가 집계",
+      "notion": "https://app.notion.com/p/43952bff70328199acf1d60255e8c064"
+     },
+     "history": []
+    },
+    {
+     "name": "테슬라 플로리다 등록 대수",
+     "latest": {
+      "date": "2026-12-09",
+      "value": "589",
+      "unit": "대",
+      "change": "",
+      "source": "Robotaxi Tracker https://robotaxitracker.com/",
+      "grade": "규제",
+      "memo": "플로리다 등록 기록을 트래커가 집계",
+      "notion": "https://app.notion.com/p/43952bff703281ad956bd522294ca48a"
+     },
+     "history": []
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "title": "연준 H.4.1 (12/16 기준 주간)",
+   "category": "연준 유동성",
+   "related": "지급준비금·총자산·TGA·순유동성",
+   "local": "2026-12-17 (목) 16:30 미 동부",
+   "kst": "2026-12-18 06:30",
+   "kst_sort": "2026-12-18T06:30:00+09:00",
+   "has_time": true,
+   "status": "예정",
+   "importance": "일반",
+   "memo": "연준 H.4.1 https://www.federalreserve.gov/releases/h41/"
+  },
+  {
+   "title": "연준 H.4.1 (12/23 기준 주간)",
+   "category": "연준 유동성",
+   "related": "지급준비금·총자산·TGA·순유동성",
+   "local": "2026-12-24 (목) 16:30 미 동부",
+   "kst": "2026-12-25 06:30",
+   "kst_sort": "2026-12-25T06:30:00+09:00",
+   "has_time": true,
+   "status": "예정",
+   "importance": "일반",
+   "memo": "연준 H.4.1 https://www.federalreserve.gov/releases/h41/ · 휴일이면 다음 영업일로 밀릴 수 있음"
+  },
+  {
+   "title": "FOMC 의사록 (12/8~9 회의)",
+   "category": "연준 유동성",
+   "related": "기준금리",
+   "local": "2026-12-30 (수) 14:00 미 동부 (예상)",
+   "kst": "2026-12-31 04:00",
+   "kst_sort": "2026-12-31T04:00:00+09:00",
+   "has_time": true,
+   "status": "예정",
+   "importance": "일반",
+   "memo": "연준: 의사록은 결정 3주 뒤 공개. 날짜는 이 규칙으로 계산(공식 공지 미확인)"
+  },
+  {
+   "title": "연준 H.4.1 (12/30 기준 주간)",
+   "category": "연준 유동성",
+   "related": "지급준비금·총자산·TGA·순유동성",
+   "local": "2026-12-31 (목) 16:30 미 동부",
+   "kst": "2027-01-01 06:30",
+   "kst_sort": "2027-01-01T06:30:00+09:00",
+   "has_time": true,
+   "status": "예정",
+   "importance": "일반",
+   "memo": "연준 H.4.1 https://www.federalreserve.gov/releases/h41/ · 휴일이면 다음 영업일로 밀릴 수 있음"
+  },
+  {
+   "title": "TSMC 2026 4분기 실적 (예정)",
+   "category": "실적 캘린더",
+   "related": "TSMC 실적·가이던스",
+   "local": "2027-01-14 미국 장 시작 전 (Theta 기준)",
+   "kst": "2027-01-14",
+   "kst_sort": "2027-01-14T00:00:00+09:00",
+   "has_time": false,
+   "status": "예정",
+   "importance": "큰 발표",
+   "memo": "Theta Research 11/30 기준, 회사 공지 확인 필요 https://www.theta.md/earnings/tsm/q4-2026"
+  },
+  {
+   "title": "마이크로소프트 FY27 2분기 실적",
+   "category": "실적 캘린더",
+   "related": "MSFT 실적·가이던스",
+   "local": "2027-01-27 (수) 장 마감 후 미 동부",
+   "kst": "2027-01-28",
+   "kst_sort": "2027-01-28T00:00:00+09:00",
+   "has_time": false,
+   "status": "예정",
+   "importance": "큰 발표",
+   "memo": "정확한 시각 미확정(보통 16시 이후 = 한국 1/28 오전 6시 이후). Theta Research"
+  },
+  {
+   "title": "메타 2026 4분기 실적",
+   "category": "실적 캘린더",
+   "related": "META 실적·가이던스",
+   "local": "2027-01-27 (수) 장 마감 후 미 동부",
+   "kst": "2027-01-28",
+   "kst_sort": "2027-01-28T00:00:00+09:00",
+   "has_time": false,
+   "status": "예정",
+   "importance": "큰 발표",
+   "memo": "정확한 시각 미확정. Theta Research"
+  },
+  {
+   "title": "FOMC 금리 결정",
+   "category": "연준 유동성",
+   "related": "기준금리",
+   "local": "2027-01-27 (수) 14:00 미 동부",
+   "kst": "2027-01-28 04:00",
+   "kst_sort": "2027-01-28T04:00:00+09:00",
+   "has_time": true,
+   "status": "예정",
+   "importance": "큰 발표",
+   "memo": "회의 1/26~27. 기자회견 14:30 미 동부 https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+  },
+  {
+   "title": "알파벳 2026 4분기 실적 (추정일)",
+   "category": "실적 캘린더",
+   "related": "GOOGL 실적·가이던스",
+   "local": "2027-02-03 (수) 장 마감 후 미 동부 (추정)",
+   "kst": "2027-02-04",
+   "kst_sort": "2027-02-04T00:00:00+09:00",
+   "has_time": false,
+   "status": "예정",
+   "importance": "큰 발표",
+   "memo": "회사 미확정, MarketBeat 과거 일정 기반 추정"
+  },
+  {
+   "title": "아마존 2026 4분기 실적",
+   "category": "실적 캘린더",
+   "related": "AMZN 실적·가이던스",
+   "local": "2027-02-04 (목) 장 마감 후 미 동부",
+   "kst": "2027-02-05",
+   "kst_sort": "2027-02-05T00:00:00+09:00",
+   "has_time": false,
+   "status": "예정",
+   "importance": "큰 발표",
+   "memo": "정확한 시각 미확정. Theta Research"
+  },
+  {
+   "title": "엔비디아 FY27 4분기 실적",
+   "category": "실적 캘린더",
+   "related": "NVDA 실적·가이던스",
+   "local": "2027-02-24 (수) 장 마감 후 미 동부",
+   "kst": "2027-02-25",
+   "kst_sort": "2027-02-25T00:00:00+09:00",
+   "has_time": false,
+   "status": "예정",
+   "importance": "큰 발표",
+   "memo": "Theta Research. 60일 밖이라 캘린더 미등록"
+  },
+  {
+   "title": "브로드컴 FY27 1분기 실적",
+   "category": "실적 캘린더",
+   "related": "AVGO 실적·가이던스",
+   "local": "2027-03-03 (수) 장 마감 후 미 동부",
+   "kst": "2027-03-04",
+   "kst_sort": "2027-03-04T00:00:00+09:00",
+   "has_time": false,
+   "status": "예정",
+   "importance": "큰 발표",
+   "memo": "Theta Research. 60일 밖이라 캘린더 미등록"
+  },
+  {
+   "title": "FOMC 금리 결정 (3월)",
+   "category": "연준 유동성",
+   "related": "기준금리",
+   "local": "2027-03-17 (수) 14:00 미 동부(서머타임)",
+   "kst": "2027-03-18 03:00",
+   "kst_sort": "2027-03-18T03:00:00+09:00",
+   "has_time": true,
+   "status": "예정",
+   "importance": "큰 발표",
+   "memo": "회의 3/16~17. 60일 밖이라 캘린더 미등록"
+  }
+ ]
+}
