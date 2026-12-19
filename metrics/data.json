@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 21:15",
+ "updated": "2026-12-19 19:27",
  "categories": [
   {
    "name": "실적 캘린더",
@@ -123,6 +123,146 @@
    "name": "연준 유동성",
    "icon": "🏦",
    "metrics": [
+    {
+     "name": "PCE 물가 MoM (전월 대비) (PCEPI)",
+     "latest": {
+      "date": "2026-10-01",
+      "value": "0.32",
+      "unit": "%",
+      "change": "−0.18%p",
+      "source": "FRED PCEPI https://fred.stlouisfed.org/series/PCEPI",
+      "grade": "공식",
+      "memo": "2026년 10월 지수 132.703. 계절조정 지수로 계산. 날짜는 기준월(발표일은 다음 달). 변동률은 직전월 대비 %p",
+      "notion": "https://app.notion.com/p/43b52bff703281b092a0dbaaf3348a23"
+     },
+     "history": [
+      {
+       "date": "2026-09-01",
+       "value": "0.50",
+       "unit": "%",
+       "change": "+0.16%p",
+       "source": "FRED PCEPI https://fred.stlouisfed.org/series/PCEPI",
+       "grade": "공식",
+       "memo": "2026년 09월 지수 132.283. 계절조정 지수로 계산. 날짜는 기준월(발표일은 다음 달). 변동률은 직전월 대비 %p",
+       "notion": "https://app.notion.com/p/43b52bff70328181999ff084c8596242"
+      },
+      {
+       "date": "2026-08-01",
+       "value": "0.34",
+       "unit": "%",
+       "change": "+0.28%p",
+       "source": "FRED PCEPI https://fred.stlouisfed.org/series/PCEPI",
+       "grade": "공식",
+       "memo": "2026년 08월 지수 131.625. 계절조정 지수로 계산. 날짜는 기준월(발표일은 다음 달). 변동률은 직전월 대비 %p",
+       "notion": "https://app.notion.com/p/43b52bff70328120a57ec781316f3379"
+      }
+     ]
+    },
+    {
+     "name": "PCE 물가 YoY (전년 동월 대비) (PCEPI)",
+     "latest": {
+      "date": "2026-10-01",
+      "value": "3.84",
+      "unit": "%",
+      "change": "+0.18%p",
+      "source": "FRED PCEPI https://fred.stlouisfed.org/series/PCEPI",
+      "grade": "공식",
+      "memo": "2026년 10월 지수 132.703. 계절조정 지수로 계산. 날짜는 기준월(발표일은 다음 달). 변동률은 직전월 대비 %p",
+      "notion": "https://app.notion.com/p/43b52bff703281dbab1dffef1cb985d7"
+     },
+     "history": [
+      {
+       "date": "2026-09-01",
+       "value": "3.67",
+       "unit": "%",
+       "change": "+0.21%p",
+       "source": "FRED PCEPI https://fred.stlouisfed.org/series/PCEPI",
+       "grade": "공식",
+       "memo": "2026년 09월 지수 132.283. 계절조정 지수로 계산. 날짜는 기준월(발표일은 다음 달). 변동률은 직전월 대비 %p",
+       "notion": "https://app.notion.com/p/43b52bff7032815792cccfbaaa730b8e"
+      },
+      {
+       "date": "2026-08-01",
+       "value": "3.46",
+       "unit": "%",
+       "change": "+0.08%p",
+       "source": "FRED PCEPI https://fred.stlouisfed.org/series/PCEPI",
+       "grade": "공식",
+       "memo": "2026년 08월 지수 131.625. 계절조정 지수로 계산. 날짜는 기준월(발표일은 다음 달). 변동률은 직전월 대비 %p",
+       "notion": "https://app.notion.com/p/43b52bff703281828ed9ead22dad1072"
+      }
+     ]
+    },
+    {
+     "name": "근원 PCE 물가 MoM (전월 대비) (PCEPILFE)",
+     "latest": {
+      "date": "2026-10-01",
+      "value": "0.29",
+      "unit": "%",
+      "change": "−0.03%p",
+      "source": "FRED PCEPILFE https://fred.stlouisfed.org/series/PCEPILFE",
+      "grade": "공식",
+      "memo": "2026년 10월 지수 131.312. 계절조정 지수로 계산. 날짜는 기준월(발표일은 다음 달). 변동률은 직전월 대비 %p",
+      "notion": "https://app.notion.com/p/43b52bff70328161af1fd18cb0b2fd2d"
+     },
+     "history": [
+      {
+       "date": "2026-09-01",
+       "value": "0.32",
+       "unit": "%",
+       "change": "+0.05%p",
+       "source": "FRED PCEPILFE https://fred.stlouisfed.org/series/PCEPILFE",
+       "grade": "공식",
+       "memo": "2026년 09월 지수 130.929. 계절조정 지수로 계산. 날짜는 기준월(발표일은 다음 달). 변동률은 직전월 대비 %p",
+       "notion": "https://app.notion.com/p/43b52bff703281ec9fb0d7ee83dec618"
+      },
+      {
+       "date": "2026-08-01",
+       "value": "0.27",
+       "unit": "%",
+       "change": "+0.14%p",
+       "source": "FRED PCEPILFE https://fred.stlouisfed.org/series/PCEPILFE",
+       "grade": "공식",
+       "memo": "2026년 08월 지수 130.505. 계절조정 지수로 계산. 날짜는 기준월(발표일은 다음 달). 변동률은 직전월 대비 %p",
+       "notion": "https://app.notion.com/p/43b52bff70328143a3a6debef136478d"
+      }
+     ]
+    },
+    {
+     "name": "근원 PCE 물가 YoY (전년 동월 대비) (PCEPILFE)",
+     "latest": {
+      "date": "2026-10-01",
+      "value": "3.26",
+      "unit": "%",
+      "change": "+0.12%p",
+      "source": "FRED PCEPILFE https://fred.stlouisfed.org/series/PCEPILFE",
+      "grade": "공식",
+      "memo": "2026년 10월 지수 131.312. 계절조정 지수로 계산. 날짜는 기준월(발표일은 다음 달). 변동률은 직전월 대비 %p",
+      "notion": "https://app.notion.com/p/43b52bff703281f9a79af3d50daf9f07"
+     },
+     "history": [
+      {
+       "date": "2026-09-01",
+       "value": "3.14",
+       "unit": "%",
+       "change": "+0.10%p",
+       "source": "FRED PCEPILFE https://fred.stlouisfed.org/series/PCEPILFE",
+       "grade": "공식",
+       "memo": "2026년 09월 지수 130.929. 계절조정 지수로 계산. 날짜는 기준월(발표일은 다음 달). 변동률은 직전월 대비 %p",
+       "notion": "https://app.notion.com/p/43b52bff703281008d9bdaccb1b22218"
+      },
+      {
+       "date": "2026-08-01",
+       "value": "3.05",
+       "unit": "%",
+       "change": "+0.05%p",
+       "source": "FRED PCEPILFE https://fred.stlouisfed.org/series/PCEPILFE",
+       "grade": "공식",
+       "memo": "2026년 08월 지수 130.505. 계절조정 지수로 계산. 날짜는 기준월(발표일은 다음 달). 변동률은 직전월 대비 %p",
+       "notion": "https://app.notion.com/p/43b52bff7032811d9e98ddcafb5f7ebd"
+      }
+     ]
+    },
     {
      "name": "기준금리 (DFEDTARL~DFEDTARU)",
      "latest": {
@@ -1443,6 +1583,18 @@
    "memo": "연준 H.4.1 https://www.federalreserve.gov/releases/h41/"
   },
   {
+   "title": "BEA 개인소득·지출 (PCE, 11월분)",
+   "category": "연준 유동성",
+   "related": "11월 PCE·근원 PCE YoY/MoM",
+   "local": "2026-12-23 08:30 미 동부",
+   "kst": "2026-12-23 22:30",
+   "kst_sort": "2026-12-23T22:30:00+09:00",
+   "has_time": true,
+   "status": "예정",
+   "importance": "큰 발표",
+   "memo": "BEA 발표 일정 https://www.bea.gov/news/schedule · https://apps.bea.gov/API/signup/release_dates.json"
+  },
+  {
    "title": "연준 H.4.1 (12/23 기준 주간)",
    "category": "연준 유동성",
    "related": "지급준비금·총자산·TGA·순유동성",
@@ -1525,6 +1677,18 @@
    "status": "예정",
    "importance": "큰 발표",
    "memo": "회의 1/26~27. 기자회견 14:30 미 동부 https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+  },
+  {
+   "title": "BEA 개인소득·지출 (PCE, 12월분)",
+   "category": "연준 유동성",
+   "related": "12월 PCE·근원 PCE YoY/MoM",
+   "local": "2027-01-28 08:30 미 동부",
+   "kst": "2027-01-28 22:30",
+   "kst_sort": "2027-01-28T22:30:00+09:00",
+   "has_time": true,
+   "status": "예정",
+   "importance": "큰 발표",
+   "memo": "BEA 발표 일정 https://www.bea.gov/news/schedule · https://apps.bea.gov/API/signup/release_dates.json"
   },
   {
    "title": "알파벳 2026 4분기 실적 (추정일)",
